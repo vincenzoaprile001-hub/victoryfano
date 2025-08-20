@@ -1,0 +1,133 @@
+body {
+    background-image: url(https://wallpapercave.com/wp/wp6047290.jpg);
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+.established {
+    font-style: italic;
+}
+
+h1, h2, p {
+    text-align: center;
+}
+
+.menu {
+    width: 80%;
+    background-color: powderblue;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    max-width: 500px;
+    
+}
+.contorno{
+background-color: aliceblue;
+ padding: 25px;
+ max-width: 550px;
+  margin-left: auto;
+    margin-right: auto;
+}
+img {
+    width: 15%;
+    background-color: powderblue;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.imgdrink{
+              width: 10%;
+}
+.imgice{
+width:13%;
+}
+hr {
+    height: 2px;
+    background-color: aliceblue;
+    border-color: aliceblue;
+}
+
+.bottom-line {
+    margin-top: 25px;
+}
+
+h1, h2 {
+    font-family: perpetua;
+}
+.insta{
+background-image: url(https://dreamfoundry.org/wp-content/uploads/2018/12/instagram-logo-png-transparent-background.png);
+background-size: cover;
+            background-position: center;
+            width: 50px; /* Reduced width */
+            height: 50px;  /* Reduced height */
+            background-color: powderblue;
+            font-size: 1rem; /* Smaller font size */
+            text-align: center;
+            cursor: pointer;
+            border-radius: 8px;
+            border-color: powderblue;
+           
+}
+.face{
+background-image: url(http://pngimg.com/uploads/facebook_logos/facebook_logos_PNG19748.png);
+background-size: cover;
+            background-position: center;
+            width: 50px; /* Reduced width */
+            height: 50px;  /* Reduced height */
+            background-color: powderblue;
+            font-size: 1rem; /* Smaller font size */
+            text-align: center;
+            cursor: pointer;
+            border-radius: 8px;
+            border-color: powderblue;
+          
+}
+.item p {
+    display: inline-block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.flavor, .dessert {
+    text-align: left;
+    width: 75%;
+}
+
+.price {
+    text-align: right;
+    width: 25%;
+}
+
+/* FOOTER */
+
+footer {
+    font-size: 14px;
+}
+
+
+a {
+    color: black;
+}
+
+a:visited {
+    color: black;
+}
+
+a:hover {
+    color: brown;
+}
+
+a:active {
+    color: brown;
+}
